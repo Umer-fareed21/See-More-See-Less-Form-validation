@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORM VALIDATION</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="wert">
+        <h1>Login form</h1>
+    </div>
+
+    <section class="sw2">
+        <div class="sec">
+            <h5>Trems & Conditions</h5>
+            <p id="par">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam et esse commodi ut recusandae non itaque maxime harum exercitationem
+            </p>
+            <span id="btn" onclick="expand()"> see more</span>
+        </div>
+    </section>
+
+    <section class="sw4">
+        <div class="form-val">
+            <form onsubmit="submitHandler(event)">
+                <h1>Login</h1>
+                <input type="text" id="email" placeholder="enter emale" />
+                <input type="password" id="password" placeholder="enter password" />
+
+                <button>login</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</body>
+
+</html>

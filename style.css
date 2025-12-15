@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: rgba(109, 109, 109, 0.243);
+    display: flex;
+    flex-direction: column;
+}
+
+.sw2 {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.sec h5 {
+    color: green;
+    font-weight: 700;
+}
+
+.sec {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    gap: 10px;
+    width: 75%;
+    flex-direction: column;
+}
+
+#par {
+    line-height: 26px;
+    letter-spacing: 1px;
+    color: #6b6b6b;
+}
+
+#btn {
+    color: blue;
+    cursor: pointer;
+}
+
+.sw4 {
+    margin-top: 50px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+    background-color: aliceblue;
+    padding: 50px 50px 100px 50px;
+    border-radius: 20px;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+
+form button {
+    margin-top: 50px;
+    width: 120px;
+    padding: 10px 10px;
+    border: transparent;
+    background-color: rgb(50, 197, 231);
+    border-radius: 5px;
+}
+
+.form-val {
+    display: flex;
+    justify-content: center;
+}
+
+#email, #password {
+    padding: 8px 10px;
+    width: 300px;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+
+.wert {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    margin-top: 80px;
+}
+
+.wert h1 {
+    font-size: 40px;
+    color: rgb(50, 197, 231);
+}
